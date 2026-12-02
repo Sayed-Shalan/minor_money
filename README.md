@@ -1,6 +1,6 @@
 # minor_money
 
-[![CI](https://github.com/Sayed-Shalan/minor_money/actions/workflows/ci.yml/badge.svg)](https://github.com/Sayed-Shalan/minor_money/actions/workflows/ci.yml)
+[![CI](https://github.com/Sayed-Shalan/minor_money/workflows/CI/badge.svg)](https://github.com/Sayed-Shalan/minor_money/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Exact money arithmetic for Dart. An amount is an integer count of minor units
