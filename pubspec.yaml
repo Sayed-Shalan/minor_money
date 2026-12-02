@@ -1,0 +1,17 @@
+name: minor_money
+description: Exact money arithmetic on integer minor units. Parsing, allocation, rounding and formatting with no doubles.
+version: 0.1.0
+repository: https://github.com/Sayed-Shalan/minor_money
+issue_tracker: https://github.com/Sayed-Shalan/minor_money/issues
+topics:
+  - money
+  - currency
+  - finance
+  - decimal
+
+environment:
+  sdk: ^3.4.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
